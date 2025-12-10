@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560.0" prefWidth="698.0" styleClass="center-pane" stylesheets="@DashboardStyle.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unicauca.FrontManagement.controllers.AssignEvaluatorsController">
+    <children>
+        <HBox layoutX="82.0" layoutY="63.0" prefHeight="472.0" styleClass="info-pane" stylesheets="@DashboardStyle.css">
+            <children>
+                <VBox prefHeight="388.0" prefWidth="300.0" stylesheets="@DashboardStyle.css">
+                    <children>
+                        <VBox prefWidth="100.0">
+                            <children>
+                                <HBox>
+                                    <children>
+                                        <Label text="Seleccione los evaluadores a asignar">
+                                            <HBox.margin>
+                                                <Insets left="30.0" top="10.0" />
+                                            </HBox.margin>
+                                            <font>
+                                                <Font name="System Bold" size="15.0" />
+                                            </font>
+                                        </Label>
+                                    </children>
+                                </HBox>
+                                <HBox />
+                            </children>
+                        </VBox>
+                  <HBox prefHeight="35.0" prefWidth="300.0" />
+                        <VBox>
+                            <children>
+                                <HBox>
+                                    <children>
+                                        <Label text="Evaluador 1">
+                                            <HBox.margin>
+                                                <Insets left="30.0" top="10.0" />
+                                            </HBox.margin>
+                                            <font>
+                                                <Font name="System Bold" size="15.0" />
+                                            </font>
+                                        </Label>
+                                    </children>
+                                </HBox>
+                                <HBox>
+                                    <children>
+                                        <ComboBox fx:id="cbxEvaluator" prefHeight="26.0" prefWidth="232.0">
+                                            <HBox.margin>
+                                                <Insets left="30.0" top="10.0" />
+                                            </HBox.margin>
+                              </ComboBox>
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                        <VBox prefWidth="100.0">
+                            <children>
+                                <HBox>
+                                    <children>
+                                        <Label text="Evaluador 2">
+                                            <HBox.margin>
+                                                <Insets left="30.0" top="10.0" />
+                                            </HBox.margin>
+                                            <font>
+                                                <Font name="System Bold" size="15.0" />
+                                            </font>
+                                        </Label>
+                                    </children>
+                                </HBox>
+                                <HBox />
+                                <ComboBox fx:id="cbxEvaluator2" prefHeight="26.0" prefWidth="230.0">
+                                    <VBox.margin>
+                                        <Insets left="30.0" top="10.0" />
+                                    </VBox.margin></ComboBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+                <VBox prefHeight="388.0" prefWidth="316.0" stylesheets="@DashboardStyle.css">
+                    <children>
+                        <VBox prefWidth="100.0">
+                            <children>
+                                <HBox />
+                                <HBox />
+                            </children>
+                        </VBox>
+                        <VBox fx:id="vBoxEstudiante2" layoutX="11.0" layoutY="11.0" prefWidth="100.0" visible="false">
+                            <children>
+                                <HBox />
+                                <HBox />
+                            </children>
+                        </VBox>
+                        <VBox layoutX="11.0" layoutY="11.0" prefWidth="100.0">
+                            <children>
+                                <HBox />
+                                <HBox>
+                                    <children>
+                                        <VBox>
+                                            <padding>
+                                                <Insets bottom="20.0" left="30.0" top="15.0" />
+                                            </padding>
+                                        </VBox>
+                                    </children>
+                                </HBox>
+                                <HBox />
+                                <HBox prefHeight="30.0" prefWidth="242.0">
+                                    <children>
+                              <Button fx:id="btnCancel" alignment="CENTER_RIGHT" contentDisplay="RIGHT" mnemonicParsing="false" onMouseClicked="#eventClickBtnCancel" prefHeight="20.0" prefWidth="83.0" style="-fx-background-radius: 20; -fx-background-color: #7E88AE;" text="Cancelar" textAlignment="CENTER" textFill="WHITE">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <font>
+                                    <Font size="16.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="10.0" right="10.0" top="75.0" />
+                                 </HBox.margin>
+                              </Button>
+                                        <Button fx:id="btnUpload" alignment="CENTER_RIGHT" contentDisplay="RIGHT" mnemonicParsing="false" onMouseClicked="#eventClickBtnUpload" prefHeight="37.0" prefWidth="71.0" style="-fx-background-radius: 20; -fx-background-color: #27AA48;" text="Subir" textAlignment="CENTER" textFill="WHITE">
+                                            <HBox.margin>
+                                                <Insets left="10.0" top="75.0" />
+                                            </HBox.margin>
+                                            <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                            </cursor>
+                                            <font>
+                                                <Font size="16.0" />
+                                            </font>
+                                 <padding>
+                                    <Insets right="15.0" />
+                                 </padding>
+                                        </Button>
+                                    </children>
+                           <padding>
+                              <Insets bottom="30.0" />
+                           </padding>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+        <VBox layoutX="-2.0" prefHeight="38.0" prefWidth="767.0" styleClass="top-pane" stylesheets="@DashboardStyle.css">
+            <children>
+                <HBox prefHeight="27.0" prefWidth="757.0">
+                    <opaqueInsets>
+                        <Insets />
+                    </opaqueInsets>
+                    <children>
+                        <Label text="Dashboard">
+                            <HBox.margin>
+                                <Insets left="30.0" />
+                            </HBox.margin>
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+                        <Separator opacity="0.3" orientation="VERTICAL">
+                            <opaqueInsets>
+                                <Insets />
+                            </opaqueInsets>
+                            <padding>
+                                <Insets left="5.0" />
+                            </padding>
+                        </Separator>
+                        <Label prefHeight="22.0" prefWidth="150.0" text="Asignar Evaluadores">
+                            <font>
+                                <Font name="System Bold Italic" size="15.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets left="5.0" />
+                            </HBox.margin>
+                        </Label>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
